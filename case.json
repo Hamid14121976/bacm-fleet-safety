@@ -1,0 +1,446 @@
+{
+ "J": 120,
+ "n_none": 18,
+ "adopt_counts": {
+  "AEB": 43,
+  "ISA": 53,
+  "SideGuard": 35,
+  "DirectVision/BSD": 39,
+  "Telematics": 69,
+  "DriverTraining": 61,
+  "Coaching": 39,
+  "RouteMgmt": 24
+ },
+ "mean_components": 3.5588235294117645,
+ "obs_after_total": 10649,
+ "before_total": 13421,
+ "pairs": [
+  "AEB x ISA",
+  "AEB x SideGuard",
+  "AEB x DirectVision/BSD",
+  "AEB x Telematics",
+  "AEB x DriverTraining",
+  "AEB x Coaching",
+  "ISA x SideGuard",
+  "ISA x DirectVision/BSD",
+  "ISA x Telematics",
+  "ISA x DriverTraining",
+  "ISA x Coaching",
+  "ISA x RouteMgmt",
+  "SideGuard x DirectVision/BSD",
+  "SideGuard x Telematics",
+  "SideGuard x DriverTraining",
+  "SideGuard x Coaching",
+  "SideGuard x RouteMgmt",
+  "DirectVision/BSD x Telematics",
+  "DirectVision/BSD x DriverTraining",
+  "DirectVision/BSD x Coaching",
+  "Telematics x DriverTraining",
+  "Telematics x Coaching",
+  "Telematics x RouteMgmt",
+  "DriverTraining x Coaching",
+  "DriverTraining x RouteMgmt",
+  "Coaching x RouteMgmt"
+ ],
+ "max_rhat": 1.012293050330739,
+ "n_draws": 16000,
+ "components": [
+  {
+   "name": "AEB",
+   "true_cmf": 0.8025187979624785,
+   "cmf": 0.818845508767947,
+   "lo": 0.7172542217344491,
+   "hi": 0.9416519212118902,
+   "p_benefit": 0.9973125,
+   "p_best": 0.3381875,
+   "sucra": 0.8224285714285714,
+   "mean_rank": 2.243
+  },
+  {
+   "name": "ISA",
+   "true_cmf": 0.835270211411272,
+   "cmf": 0.8060455756011693,
+   "lo": 0.7283794534252173,
+   "hi": 0.8918189708727063,
+   "p_benefit": 1.0,
+   "p_best": 0.434625,
+   "sucra": 0.8726339285714285,
+   "mean_rank": 1.8915625
+  },
+  {
+   "name": "SideGuard",
+   "true_cmf": 0.9231163463866358,
+   "cmf": 0.9357017548928827,
+   "lo": 0.8375878234073167,
+   "hi": 1.0489394954922722,
+   "p_benefit": 0.88275,
+   "p_best": 0.00425,
+   "sucra": 0.3590178571428571,
+   "mean_rank": 5.486875
+  },
+  {
+   "name": "DirectVision/BSD",
+   "true_cmf": 0.8869204367171575,
+   "cmf": 0.863226522663557,
+   "lo": 0.723553107032709,
+   "hi": 0.9844889554470226,
+   "p_benefit": 0.9875,
+   "p_best": 0.137625,
+   "sucra": 0.6433571428571428,
+   "mean_rank": 3.4965
+  },
+  {
+   "name": "Telematics",
+   "true_cmf": 0.9607894391523232,
+   "cmf": 0.9429983684256508,
+   "lo": 0.8515817285333128,
+   "hi": 1.0475746489914193,
+   "p_benefit": 0.8743125,
+   "p_best": 0.0025625,
+   "sucra": 0.32401785714285714,
+   "mean_rank": 5.731875
+  },
+  {
+   "name": "DriverTraining",
+   "true_cmf": 0.951229424500714,
+   "cmf": 0.9647744421053873,
+   "lo": 0.8629604972959404,
+   "hi": 1.0819157397405716,
+   "p_benefit": 0.7365,
+   "p_best": 0.0006875,
+   "sucra": 0.24015178571428566,
+   "mean_rank": 6.3189375
+  },
+  {
+   "name": "Coaching",
+   "true_cmf": 0.8693582353988059,
+   "cmf": 0.8889769399589624,
+   "lo": 0.7541768832742057,
+   "hi": 1.1018161711165098,
+   "p_benefit": 0.86575,
+   "p_best": 0.0803125,
+   "sucra": 0.5472053571428571,
+   "mean_rank": 4.1695625
+  },
+  {
+   "name": "RouteMgmt",
+   "true_cmf": 0.9323938199059483,
+   "cmf": 0.979851316434615,
+   "lo": 0.8643447347668018,
+   "hi": 1.1099243914765171,
+   "p_benefit": 0.6236875,
+   "p_best": 0.00175,
+   "sucra": 0.19118749999999998,
+   "mean_rank": 6.6616875
+  }
+ ],
+ "interactions": [
+  {
+   "pair": "AEB x ISA",
+   "true": 0.09,
+   "mean": 0.002624516804596513,
+   "lo": -0.09935180314925453,
+   "hi": 0.11853984861586277,
+   "p_neg": 0.48125,
+   "n_co": 34
+  },
+  {
+   "pair": "AEB x SideGuard",
+   "true": 0.0,
+   "mean": 0.0026928207550142797,
+   "lo": -0.11114171217849511,
+   "hi": 0.13762353786685452,
+   "p_neg": 0.4866875,
+   "n_co": 11
+  },
+  {
+   "pair": "AEB x DirectVision/BSD",
+   "true": 0.0,
+   "mean": -0.016447991395897175,
+   "lo": -0.18976808831793204,
+   "hi": 0.06709734130409799,
+   "p_neg": 0.5809375,
+   "n_co": 17
+  },
+  {
+   "pair": "AEB x Telematics",
+   "true": 0.0,
+   "mean": 0.009834005719471342,
+   "lo": -0.09184445467140102,
+   "hi": 0.17972025703966887,
+   "p_neg": 0.4655,
+   "n_co": 32
+  },
+  {
+   "pair": "AEB x DriverTraining",
+   "true": 0.0,
+   "mean": -0.12604265405462392,
+   "lo": -0.49079473927450556,
+   "hi": 0.02261735668227505,
+   "p_neg": 0.7885625,
+   "n_co": 27
+  },
+  {
+   "pair": "AEB x Coaching",
+   "true": 0.0,
+   "mean": -0.008642012188242953,
+   "lo": -0.15898350329195504,
+   "hi": 0.09328511438010868,
+   "p_neg": 0.547375,
+   "n_co": 21
+  },
+  {
+   "pair": "ISA x SideGuard",
+   "true": 0.0,
+   "mean": -0.003023543460306701,
+   "lo": -0.12522611097555325,
+   "hi": 0.10273971267467044,
+   "p_neg": 0.5111875,
+   "n_co": 15
+  },
+  {
+   "pair": "ISA x DirectVision/BSD",
+   "true": 0.0,
+   "mean": 0.00872315451824527,
+   "lo": -0.07658772441572426,
+   "hi": 0.13780462214298478,
+   "p_neg": 0.4465625,
+   "n_co": 20
+  },
+  {
+   "pair": "ISA x Telematics",
+   "true": 0.0,
+   "mean": -0.019714789374807366,
+   "lo": -0.19706666493786318,
+   "hi": 0.05923528988577449,
+   "p_neg": 0.5988125,
+   "n_co": 36
+  },
+  {
+   "pair": "ISA x DriverTraining",
+   "true": 0.0,
+   "mean": 0.006035361685507022,
+   "lo": -0.0822484033709336,
+   "hi": 0.1310389720914079,
+   "p_neg": 0.464125,
+   "n_co": 31
+  },
+  {
+   "pair": "ISA x Coaching",
+   "true": 0.0,
+   "mean": -0.007111940648839647,
+   "lo": -0.13497781604385362,
+   "hi": 0.08323005621486754,
+   "p_neg": 0.5424375,
+   "n_co": 23
+  },
+  {
+   "pair": "ISA x RouteMgmt",
+   "true": 0.0,
+   "mean": 0.011362122116812671,
+   "lo": -0.07223893185057458,
+   "hi": 0.15687370546342108,
+   "p_neg": 0.4365625,
+   "n_co": 11
+  },
+  {
+   "pair": "SideGuard x DirectVision/BSD",
+   "true": 0.0,
+   "mean": -0.008207867477238855,
+   "lo": -0.14775351816196336,
+   "hi": 0.08719728452804644,
+   "p_neg": 0.5449375,
+   "n_co": 17
+  },
+  {
+   "pair": "SideGuard x Telematics",
+   "true": 0.0,
+   "mean": 0.020033439663738304,
+   "lo": -0.06456027491333445,
+   "hi": 0.2150331189120396,
+   "p_neg": 0.404875,
+   "n_co": 24
+  },
+  {
+   "pair": "SideGuard x DriverTraining",
+   "true": 0.0,
+   "mean": -0.01375687902329005,
+   "lo": -0.1795941240796953,
+   "hi": 0.07428313640172275,
+   "p_neg": 0.565125,
+   "n_co": 20
+  },
+  {
+   "pair": "SideGuard x Coaching",
+   "true": 0.0,
+   "mean": -0.06495798802921043,
+   "lo": -0.3989331650441568,
+   "hi": 0.04283076541963745,
+   "p_neg": 0.6970625,
+   "n_co": 13
+  },
+  {
+   "pair": "SideGuard x RouteMgmt",
+   "true": 0.0,
+   "mean": -0.0031527033846318747,
+   "lo": -0.13975203633250663,
+   "hi": 0.11610483729538666,
+   "p_neg": 0.5115,
+   "n_co": 8
+  },
+  {
+   "pair": "DirectVision/BSD x Telematics",
+   "true": 0.0,
+   "mean": 0.02185234536563687,
+   "lo": -0.062058034049694843,
+   "hi": 0.20702090689186967,
+   "p_neg": 0.3875625,
+   "n_co": 26
+  },
+  {
+   "pair": "DirectVision/BSD x DriverTraining",
+   "true": 0.0,
+   "mean": 0.11675483082835306,
+   "lo": -0.023693647779533616,
+   "hi": 0.47942970351217357,
+   "p_neg": 0.2120625,
+   "n_co": 28
+  },
+  {
+   "pair": "DirectVision/BSD x Coaching",
+   "true": 0.0,
+   "mean": 0.024526819113662623,
+   "lo": -0.05728597750131168,
+   "hi": 0.22786235147859496,
+   "p_neg": 0.384125,
+   "n_co": 14
+  },
+  {
+   "pair": "Telematics x DriverTraining",
+   "true": 0.0,
+   "mean": -0.0030533286433218447,
+   "lo": -0.1112915634538432,
+   "hi": 0.08855513077904732,
+   "p_neg": 0.5163125,
+   "n_co": 41
+  },
+  {
+   "pair": "Telematics x Coaching",
+   "true": -0.1,
+   "mean": -0.103558309563004,
+   "lo": -0.46184364379237663,
+   "hi": 0.02679513474388355,
+   "p_neg": 0.7591875,
+   "n_co": 38
+  },
+  {
+   "pair": "Telematics x RouteMgmt",
+   "true": 0.0,
+   "mean": 0.011862662411014677,
+   "lo": -0.07797438318903037,
+   "hi": 0.1577418921482439,
+   "p_neg": 0.4315,
+   "n_co": 19
+  },
+  {
+   "pair": "DriverTraining x Coaching",
+   "true": 0.05,
+   "mean": 0.011688974196896875,
+   "lo": -0.0731075376023616,
+   "hi": 0.15910708625110842,
+   "p_neg": 0.43925,
+   "n_co": 25
+  },
+  {
+   "pair": "DriverTraining x RouteMgmt",
+   "true": 0.0,
+   "mean": 0.012171700524602315,
+   "lo": -0.08280272572590597,
+   "hi": 0.18213526835405108,
+   "p_neg": 0.4375,
+   "n_co": 12
+  },
+  {
+   "pair": "Coaching x RouteMgmt",
+   "true": 0.0,
+   "mean": 0.0068390459716954595,
+   "lo": -0.08978285223059596,
+   "hi": 0.1468265196925241,
+   "p_neg": 0.4645,
+   "n_co": 10
+  }
+ ],
+ "tau": [
+  0.04849411334484312,
+  0.0014217598824214353,
+  0.10166078733499756
+ ],
+ "bundles": [
+  {
+   "name": "Speed pair (AEB+ISA)",
+   "true_cmf": 0.7334469562242892,
+   "cmf": 0.6617613260213602,
+   "lo": 0.5740363071175524,
+   "hi": 0.7760082480502711,
+   "p30": 0.768375,
+   "add_cmf": 0.62935171085349,
+   "add_lo": 0.5659741529542903,
+   "add_hi": 0.7003167989858194
+  },
+  {
+   "name": "Telematics + coaching",
+   "true_cmf": 0.7557837414557255,
+   "cmf": 0.7558343661378611,
+   "lo": 0.6241759438036755,
+   "hi": 0.8796063353203528,
+   "p30": 0.17525,
+   "add_cmf": 0.7733054042428116,
+   "add_lo": 0.7019649635819836,
+   "add_hi": 0.8552432226842542
+  },
+  {
+   "name": "VRU package (side guard+direct vision+route mgmt)",
+   "true_cmf": 0.7633794943368531,
+   "cmf": 0.7825076045330632,
+   "lo": 0.5979260467275653,
+   "hi": 0.9844633282943247,
+   "p30": 0.1771875,
+   "add_cmf": 0.8306495539529012,
+   "add_lo": 0.7035672722193324,
+   "add_hi": 0.9797183758446075
+  },
+  {
+   "name": "Technology-only (AEB+ISA+side guard+direct vision)",
+   "true_cmf": 0.6004955788122659,
+   "cmf": 0.5258967487984176,
+   "lo": 0.40023315610679944,
+   "hi": 0.6751703452044981,
+   "p30": 0.9864375,
+   "add_cmf": 0.5340517510389033,
+   "add_lo": 0.4539250486044712,
+   "add_hi": 0.6249367441701127
+  },
+  {
+   "name": "Operations-only (telematics+training+coaching+route mgmt)",
+   "true_cmf": 0.7046880897187134,
+   "cmf": 0.7433120430648046,
+   "lo": 0.5909471880528778,
+   "hi": 0.9552473032559943,
+   "p30": 0.3068125,
+   "add_cmf": 0.7255355249023961,
+   "add_lo": 0.6280904820564018,
+   "add_hi": 0.8410289581284793
+  },
+  {
+   "name": "Full safe-fleet (all eight)",
+   "true_cmf": 0.4231620823177487,
+   "cmf": 0.37822358330221195,
+   "lo": 0.26658284206614785,
+   "hi": 0.5297603832237789,
+   "p30": 0.9996875,
+   "add_cmf": 0.3874735175150545,
+   "add_lo": 0.3178203406613044,
+   "add_hi": 0.46857366217973634
+  }
+ ]
+}

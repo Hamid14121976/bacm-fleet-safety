@@ -1,0 +1,218 @@
+{
+ "120-all-hs": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.0,
+    -0.011
+   ],
+   "AEBxISA": [
+    0.0,
+    -0.004
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.001
+   ]
+  },
+  "fp": 0.001,
+  "beta_rmse": 0.0479
+ },
+ "120-mech-hs": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.0,
+    -0.025
+   ],
+   "AEBxISA": [
+    0.0,
+    -0.012
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.005
+   ]
+  },
+  "fp": 0.013,
+  "beta_rmse": 0.048
+ },
+ "120-mech-hs0.3": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.0,
+    -0.03
+   ],
+   "AEBxISA": [
+    0.0,
+    -0.014
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.007
+   ]
+  },
+  "fp": 0.026,
+  "beta_rmse": 0.0484
+ },
+ "120-mech-vague": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.15,
+    -0.079
+   ],
+   "AEBxISA": [
+    0.2,
+    0.063
+   ],
+   "DriverTrainingxCoaching": [
+    0.15,
+    0.039
+   ]
+  },
+  "fp": 0.228,
+  "beta_rmse": 0.0791
+ },
+ "240-all-hs": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.02,
+    -0.019
+   ],
+   "AEBxISA": [
+    0.0,
+    0.001
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.001
+   ]
+  },
+  "fp": 0.0,
+  "beta_rmse": 0.0404
+ },
+ "240-mech-hs": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.02,
+    -0.036
+   ],
+   "AEBxISA": [
+    0.0,
+    0.003
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.004
+   ]
+  },
+  "fp": 0.0,
+  "beta_rmse": 0.04
+ },
+ "240-mech-hs0.3": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.05,
+    -0.042
+   ],
+   "AEBxISA": [
+    0.0,
+    0.003
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.005
+   ]
+  },
+  "fp": 0.0,
+  "beta_rmse": 0.0403
+ },
+ "240-mech-vague": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.27,
+    -0.114
+   ],
+   "AEBxISA": [
+    0.43,
+    0.1
+   ],
+   "DriverTrainingxCoaching": [
+    0.22,
+    0.041
+   ]
+  },
+  "fp": 0.2,
+  "beta_rmse": 0.0567
+ },
+ "480-all-hs": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.0,
+    -0.015
+   ],
+   "AEBxISA": [
+    0.0,
+    0.004
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.001
+   ]
+  },
+  "fp": 0.001,
+  "beta_rmse": 0.0325
+ },
+ "480-mech-hs": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.02,
+    -0.032
+   ],
+   "AEBxISA": [
+    0.0,
+    0.009
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.004
+   ]
+  },
+  "fp": 0.013,
+  "beta_rmse": 0.0321
+ },
+ "480-mech-hs0.3": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.03,
+    -0.036
+   ],
+   "AEBxISA": [
+    0.02,
+    0.01
+   ],
+   "DriverTrainingxCoaching": [
+    0.0,
+    0.005
+   ]
+  },
+  "fp": 0.021,
+  "beta_rmse": 0.0322
+ },
+ "480-mech-vague": {
+  "power": {
+   "TelematicsxCoaching": [
+    0.38,
+    -0.086
+   ],
+   "AEBxISA": [
+    0.47,
+    0.077
+   ],
+   "DriverTrainingxCoaching": [
+    0.15,
+    0.027
+   ]
+  },
+  "fp": 0.229,
+  "beta_rmse": 0.0383
+ }
+}
